@@ -2,10 +2,10 @@ services:
   - type: web
     name: mesi-web
     env: docker
-    repo: https://github.com/<owner>/<repo>
+    repo: https://github.com
     branch: main
     dockerfilePath: Dockerfile
-    plan: starter
+    plan: free
     envVars:
       - key: NODE_ENV
         value: production
