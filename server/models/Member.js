@@ -10,7 +10,12 @@ const MemberSchema = new Schema({
   memberNumber: { type: String, index: true, unique: true, required: true, trim: true },
   memberId: { type: String, index: true, unique: true, trim: true },
   phone: { type: String, trim: true },
-  address: { type: String, trim: true },
+  address: {
+    street: { type: String, trim: true },
+    city: { type: String, trim: true },
+    state: { type: String, trim: true },
+    postalCode: { type: String, trim: true },
+  },
   membershipType: { type: String, enum: ['Standard', 'Premium', 'Student', 'Senior'], default: 'Standard' },
   dateOfBirth: { type: Date },
   joinedAt: { type: Date, default: Date.now },
