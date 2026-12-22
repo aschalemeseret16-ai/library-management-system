@@ -266,7 +266,7 @@ function Login() {
           >
             <Box
               component="img"
-              src="/assets/book-illustration.png"
+              src="/assets/book-illustration.jpg"
               alt="Library Stack Graphic"
               sx={{
                 width: "100%",
